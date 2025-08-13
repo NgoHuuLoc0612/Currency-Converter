@@ -1,0 +1,41 @@
+# requirements.txt
+# Core dependencies
+requests
+matplotlib
+pandas
+numpy
+
+# GUI framework
+tkinter  # Usually included with Python
+
+# Database
+sqlite3  # Usually included with Python
+
+# Date and time handling
+python-dateutil
+
+# Data processing
+openpyxl # For Excel file support
+xlsxwriter # For creating Excel files
+
+# Network and HTTP
+urllib3
+certifi
+
+# JSON handling (built-in)
+json  # Built-in module
+
+# Threading (built-in)
+threading  # Built-in module
+concurrent.futures  # Built-in module
+
+# File operations (built-in)
+os  # Built-in module
+shutil  # Built-in module
+csv  # Built-in module
+
+# Logging (built-in)
+logging  # Built-in module
+
+# Configuration
+configparser
